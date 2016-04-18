@@ -26,6 +26,9 @@ Subway (only 1 room with super loot) that will be opened with a key randomly loc
 
 In future releases: Expand the subway with the teleport entrances, activable with the key of the subway, ia of players and animals and maybe another level of rooms.
 
+The items are: torch,coin, kevlar helmet, dagger, key, katana, bulletproof shield, rock, map.
+You can find them in the Rooms: 2,7,subway,5,9,24,20,0,4; being 0 the first room (or square in the map).
+
 MAP:
 ![](http://i.imgur.com/FlQgOIM.jpg)
 
